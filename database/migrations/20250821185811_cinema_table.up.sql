@@ -1,4 +1,3 @@
--- Mohon dieksekusi secara manual di DB client 🙏
 CREATE TABLE IF NOT EXISTS bioskops (
   id SERIAL PRIMARY KEY,
   nama VARCHAR(255) NOT NULL,
