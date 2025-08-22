@@ -14,7 +14,7 @@ func main() {
 	defer dbconn.StopDBConn()
 
 	// Gin
-	PORT := ":9000"
+	PORT := ":8080"
 	StartGinServer().Run(PORT)
 }
 
