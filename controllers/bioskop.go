@@ -79,7 +79,7 @@ func CreateBioskop(ctx *gin.Context) {
 
 // GET /
 func GetAllBioskop(ctx *gin.Context) {
-	queryGetBioskops := `SELECT id, nama, rating, lokasi, created_at, updated_at FROM bioskops`
+	queryGetBioskops := `SELECT id, nama, rating, lokasi, created_at, updated_at FROM bioskops ORDER BY id`
 	var bioskops []models.Bioskop
 	rows, err := connection.DBconn.Query(queryGetBioskops)
 	if err != nil {
